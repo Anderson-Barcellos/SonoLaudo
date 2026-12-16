@@ -1,0 +1,10 @@
+{
+  "name": "SonoLaudo AI — Sistema Universal de Laudos Ultrassonográficos",
+  "description": "Gerador inteligente de laudos de ultrassonografia com preenchimento guiado, terminologia técnica padronizada e raciocínio clínico integrado.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
